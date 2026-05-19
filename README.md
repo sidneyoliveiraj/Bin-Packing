@@ -3,7 +3,9 @@
 Trabalho da disciplina de Algoritmos Avançados.
 
 **Alunos:** José Lucas Andrade Fonseca e Sidney Cardoso de Oliveira Junior
+
 **Professor:** Diogo Vinicius Winck
+
 **Matéria:** Algoritmos Avançados
 
 ## Sobre o problema
