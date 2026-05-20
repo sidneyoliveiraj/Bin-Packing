@@ -2,7 +2,7 @@
 
 Trabalho da disciplina de Algoritmos Avançados.
 
-**Alunos:** José Lucas Andrade Fonseca, Sidney Cardoso de Oliveira Junior e Eder Zerek Duarte 
+**Alunos:** José Lucas Andrade Fonseca, Sidney Cardoso de Oliveira Junior, Eder Zerek Duarte e Max Buzzarello Maul
 
 **Professor:** Diogo Vinicius Winck
 
